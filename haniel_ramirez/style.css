@@ -1,0 +1,58 @@
+body{
+    background-color: lightblue;
+
+    
+}p
+{
+  background-color: #ededed;
+  padding: 20px;
+  font-family: sans-serif;
+  border-left: 5px solid #999;
+}
+div{
+  border-width: 2px;
+  text-align: center;
+ 
+  border-color: black;
+  border-style: solid;
+  font-family: monospace,;
+  font-size: 20px;
+  border-style: hidden;
+  border-radius: 10px;
+}
+h1 {
+  color: white;
+  text-align: center;
+}
+h2{
+  color: aliceblue;
+}
+h4{
+  
+  color: aliceblue;
+}
+li{
+  color: aliceblue;
+}
+
+p {
+  font-family: verdana;
+  font-size: 20px;
+}
+body {
+  background-image: url('4k-minimalist-orange-aesthetic-forest-4dy7tgghgni5mwwc.jpg');
+}
+.contenedor{
+  text-align: center;
+  text-align: center;
+  text-align: center;
+  color: aliceblue;
+}
+img{
+  width: 500px;
+  height: 400px;
+  border-radius: 25px;
+}
+div{
+  
+}
